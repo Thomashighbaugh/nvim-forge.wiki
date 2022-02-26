@@ -5,6 +5,7 @@ The thought here has been two things, the first is that were anyone else to use 
 It also makes for a neat top-most `init.lua`, which I think is a much better way to organize things in Lua code, keeping the most important code from being a hideous mess makes it mentally less straining to work with. There is a reason I don't work with emacs and the lisp monsteriousity under its hood.
 
 > Why Use Lua?
+
 For me personally, because I know a bit of Lua already from AwesomeWM configuration. Not its biggest fan but like it more than vimscript for instance.
 
 For NeoVim as software, Lua was designed to extend applications, exposing C functionality while retaining the top-to-bottom readability of the scripting languages. Which is cool, too bad its an ugly language that is practically useless everywhere else...
